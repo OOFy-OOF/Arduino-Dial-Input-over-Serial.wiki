@@ -59,7 +59,6 @@ Space inserted
 ```cpp
 const int holdDelay = 300;       // Long-press threshold (ms)
 const int doublePressDelay = 500; // Double-press window (ms)
-const int potRange = 670;        // Max analogRead value for mapping
 ```
 
 ## 🔄 Mode Transition Logic
