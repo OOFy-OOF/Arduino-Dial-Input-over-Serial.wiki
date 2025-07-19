@@ -87,13 +87,15 @@ The system tracks:
 4. Double-press Mode → "Enter"
 5. Long-press ESC → "Backspace"
 
-## ⚠️ Troubleshooting
+## ⚠️ More Troubleshooting
 | Issue | Solution |
 |-------|----------|
 | Characters skipping | Check potentiometer wiring |
 | Buttons not responding | Verify INPUT_PULLUP enabled |
 | Serial output lag | Reduce loop() delay (currently 100ms) |
 | Incorrect mode changes | Calibrate holdDelay (300ms) |
+
+Refer to [README](https://github.com/OOFy-OOF/Arduino-Dial-Input-over-Serial/blob/main/README.md#troubleshooting) for basic problems.
 
 ---
 
