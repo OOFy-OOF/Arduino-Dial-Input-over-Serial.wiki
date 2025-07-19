@@ -14,7 +14,7 @@ The input device uses:
 | ESC Button | 12 | ~ |
 
 ## 🔢 Character Modes
-### 📜 This lists all the available characters, adjust to your own needs.
+### 📜 List of characters
 ```cpp
 const char* modes[] = {
   "abcdefghijklmnopqrstuvwxyz",  // Mode 0
