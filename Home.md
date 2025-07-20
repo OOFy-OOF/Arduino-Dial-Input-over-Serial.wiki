@@ -9,9 +9,9 @@ The input device uses:
 | Component | Pin | Notes |
 |-----------|-----|-------|
 | Potentiometer | A0 | 10kΩ recommended |
-| Mode Button | 10 | ~ |
-| Confirm Button | 11 | ~ |
-| ESC Button | 12 | ~ |
+| Mode Button | 10 | INPUT_PULLUP |
+| Confirm Button | 11 | INPUT_PULLUP |
+| ESC Button | 12 | INPUT_PULLUP |
 
 ## 🔢 Character Modes
 ### 📜 List of characters
